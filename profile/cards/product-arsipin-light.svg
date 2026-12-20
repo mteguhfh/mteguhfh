@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="150" viewBox="0 0 326 150">
+<rect width="326" height="150" rx="16" fill="#ffffff" stroke="#99f6e4"/>
+<rect x="22" y="22" width="46" height="46" rx="12" fill="#2dd4bf" opacity="0.18"/>
+<text x="45" y="54" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="#2dd4bf">A</text>
+<text x="82" y="46" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="20" font-weight="800" fill="#042f2e">Arsipin</text>
+<text x="82" y="68" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="13" fill="#0d9488">arsipin.id</text>
+<text x="22" y="104" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="15" fill="#527a75">Multi-tenant document</text>
+<text x="22" y="126" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="15" fill="#527a75">management SaaS</text></svg>
