@@ -27,7 +27,7 @@ def hero(t, th):
 <rect width="1000" height="300" rx="18" fill="url(#g)"/>
 <circle cx="880" cy="40" r="150" fill="{th['accent']}" opacity="0.12"/>
 <circle cx="940" cy="260" r="110" fill="{th['accent2']}" opacity="0.10"/>
-<text x="56" y="96" {FONT} font-size="52" font-weight="800" fill="{th['text']}">Miftah Teguh</text>
+<text x="56" y="96" {FONT} font-size="52" font-weight="800" fill="{th['text']}">Nduh Hakim</text>
 <text x="58" y="140" {FONT} font-size="25" font-weight="700" fill="{th['accent']}">Full-Stack Builder · Indonesia</text>
 <text x="58" y="182" {FONT} font-size="19" fill="{th['muted']}">Building SaaS products and business systems that ship.</text>
 <text x="58" y="212" {FONT} font-size="16" fill="{th['muted']}">Arsipin · Kejar Target · Documenta · CodeCraft</text>
